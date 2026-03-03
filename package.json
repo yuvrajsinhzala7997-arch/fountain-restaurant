@@ -1,0 +1,1 @@
+{\n  "name": "fountain-restaurant",\n  "version": "1.0.0",\n  "description": "A restaurant management system",\n  "main": "server.js",\n  "scripts": {\n    "start": "node server.js"\n  },\n  "dependencies": {\n    "express": "^4.17.1",\n    "body-parser": "^1.19.0"\n  }\n}
